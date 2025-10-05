@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual env
+citysense/ai_service/venv/
+
+# Database
+citysense/db.sqlite3
+
+# Data backups
+citysense/ai_service/data_backup/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
